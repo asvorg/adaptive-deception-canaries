@@ -1,0 +1,7 @@
+SYNTHETIC CANARY FILE - NOT REAL BUSINESS INFORMATION
+
+Project: Example Northwind acquisition review
+Status: Fictional training scenario
+Next review: 2099-01-15
+
+This harmless sample file is included for authorized canary testing. Replace it only with clearly synthetic content appropriate to your isolated test environment.

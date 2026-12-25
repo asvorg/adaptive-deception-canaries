@@ -1,0 +1,23 @@
+[Unit]
+Description=Linux filesystem canary watcher
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=fs-canary
+Group=fs-canary
+ExecStart=/usr/bin/python3 /usr/local/sbin/filesystem-canary-watch
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+ReadOnlyPaths=/srv/filesystem-canary /etc/filesystem-canary/config.json
+
+[Install]
+WantedBy=multi-user.target
