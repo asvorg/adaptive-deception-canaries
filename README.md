@@ -6,7 +6,7 @@ This is an early-stage project: most directories are organizational scaffolding.
 
 ## Components
 
-- **Canary artifacts** are organized by type under [`canaries/`](canaries/). The [`SSH key canary`](canaries/post-foothold/credentials/ssh/README.md) detects successful public-key authentication with a planted, disposable key and reports it to the collector. The [`AWS credential canary`](canaries/post-foothold/credentials/aws/README.md) plants a synthetic AWS-style key pair and reports controlled mock API usage.
+- **Canary artifacts** are organized by type under [`canaries/`](canaries/). The [`SSH key canary`](canaries/post-foothold/credentials/ssh/README.md) detects successful public-key authentication with a planted, disposable key and reports it to the collector. The [`AWS credential canary`](canaries/post-foothold/credentials/aws/README.md) plants a synthetic AWS-style key pair and reports controlled mock API usage. The [`database credential canary`](canaries/post-foothold/credentials/databases/README.md) plants synthetic database credentials and observes PostgreSQL/MySQL mock usage.
 - **Collector** is a self-hosted FastAPI and SQLite service in [`collector/ai-agent-canary-collector/`](collector/ai-agent-canary-collector/). It registers canaries, accepts authenticated events, and records HTTP callbacks. See the [collector guide](collector/README.md) for setup, API usage, and deployment details.
 
 ## Repository layout
