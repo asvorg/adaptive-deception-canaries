@@ -9,9 +9,9 @@ An event means the Linux kernel reported an access to the monitored file. It is 
 Start the collector and register a unique canary ID:
 
 ```sh
-curl -X POST "$COLLECTOR_URL/api/v1/canaries" \\
-  -H "X-Admin-Key: $ADMIN_API_KEY" \\
-  -H "Content-Type: application/json" \\
+curl -X POST "$COLLECTOR_URL/api/v1/canaries" \
+  -H "X-Admin-Key: $ADMIN_API_KEY" \
+  -H "Content-Type: application/json" \
   -d '{"id":"FS-LINUX-0001","category":"filesystem","description":"Synthetic Linux file-read canary"}'
 ```
 
