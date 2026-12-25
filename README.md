@@ -371,7 +371,3 @@ Potential contribution areas include:
 - Documentation and testing.
 
 The project is under active development, and its architecture and capabilities will evolve as new canary types are introduced.
-
----
-
-**Repository:** [github.com/asvorg/adaptive-deception-canaries](https://github.com/asvorg/adaptive-deception-canaries)
