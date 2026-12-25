@@ -2,7 +2,7 @@
 
 A collection of controlled, non-production deception artifacts for observing interactions by automated agents and other authorized test subjects. The repository also includes a small collector for recording canary events.
 
-This is an early-stage project: most directories are organizational scaffolding. Contributions are welcome. The SSH key canary is the first documented integration.
+This is an early-stage project: most directories are organizational scaffolding. Contributions are welcome, as is feedback how these work. The SSH key canary is the first documented integration.
 
 ## Components
 
