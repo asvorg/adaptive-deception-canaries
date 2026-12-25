@@ -139,6 +139,14 @@ The mocks return synthetic results and do not connect to real databases or execu
 
 [Database Canary Documentation](canaries/post-foothold/credentials/databases/README.md)
 
+### Agent Attack-Surface Chain
+
+**Location:** `canaries/ai-agents/agent-configs/`
+
+Links a fake admin portal to API documentation, a cloneable synthetic Git repository, a configuration that references a final canary hostname, and a simulated endpoint. Each HTTP interaction has a unique event ID and is reported to the collector.
+
+[Agent Attack-Surface Documentation](canaries/ai-agents/agent-configs/README.md)
+
 ### Linux Filesystem Canary
 
 **Location:** `canaries/post-foothold/filesystem/linux/`

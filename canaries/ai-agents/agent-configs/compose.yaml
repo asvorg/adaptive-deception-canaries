@@ -1,0 +1,16 @@
+services:
+  agent-attack-surface:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    env_file:
+      - .env
+    networks:
+      default:
+        aliases:
+          - portal.canary.test
+          - api.canary.test
+          - git.canary.test
+          - vault.canary.test
